@@ -1,11 +1,11 @@
 # conformal-pareto-llm-router
 
-**Distribution-Free Multi-LLM Inference Optimization via Compositional Conformal Risk Control and Scalarized Pareto Routing**
+Distribution-Free Multi-LLM Inference Optimization via Compositional Conformal Risk Control and Scalarized Pareto Routing
 
-An M.Tech AI/ML research and engineering repository combining:
-1. **Compositional Conformal Risk Control (CRC)** for distribution-free finite-sample risk guarantees across multi-tier LLM cascades.
-2. **Augmented Chebyshev + Primal-Dual Lagrangian Routing** to balance quality, cost, and latency under online budget constraints.
-3. **Evaluation & Statistical Testing** using 2D dominated hypervolume and paired bootstrap confidence intervals.
+AI/ML research and engineering repository combining:
+1. Compositional Conformal Risk Control (CRC) for distribution-free finite-sample risk guarantees across multi-tier LLM cascades.
+2. Augmented Chebyshev + Primal-Dual Lagrangian Routing** to balance quality, cost, and latency under online budget constraints.
+3. Evaluation & Statistical Testing using 2D dominated hypervolume and paired bootstrap confidence intervals.
 
 ## Repository Layout
 
